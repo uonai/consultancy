@@ -1,0 +1,146 @@
+{
+  "_comment": "Generic SaaS-style fictional client companies for local-dev seeding. The implementer copies this into packages/db/seed/personas.json and the data-modeler can extend it with tool-specific tables. Names are fictional; any resemblance to real companies is coincidence.",
+  "companies": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "name": "Northwind Robotics",
+      "industry": "Industrial automation",
+      "size": "210 employees",
+      "stage": "Series B",
+      "hq": "Pittsburgh, PA",
+      "website": "https://example-northwind-robotics.com",
+      "primary_contact": {
+        "name": "Maya Patel",
+        "title": "VP of Engineering",
+        "email": "maya.patel@example-northwind.test"
+      },
+      "deals": [
+        {
+          "id": "11111111-1111-1111-1111-111111111101",
+          "title": "Robotics fleet observability platform",
+          "stage": "discovery",
+          "amount_usd": 240000,
+          "trigger_event": "Field robots are running blind; ops team is firefighting failures with no telemetry"
+        }
+      ],
+      "projects": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "name": "Cypress Health",
+      "industry": "Healthtech / RPM",
+      "size": "85 employees",
+      "stage": "Series A",
+      "hq": "Austin, TX",
+      "website": "https://example-cypress-health.com",
+      "primary_contact": {
+        "name": "Dr. Ben Shore",
+        "title": "Chief Medical Officer",
+        "email": "ben.shore@example-cypress.test"
+      },
+      "deals": [
+        {
+          "id": "11111111-1111-1111-1111-111111111201",
+          "title": "Provider-facing patient timeline tool",
+          "stage": "proposal",
+          "amount_usd": 180000,
+          "trigger_event": "Clinician burnout from chart-hopping; provider NPS is dropping"
+        }
+      ],
+      "projects": [
+        {
+          "id": "22222222-2222-2222-2222-222222222201",
+          "title": "HIPAA-aligned audit logging upgrade",
+          "status": "in_flight",
+          "phase": "delivery"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "name": "Perch Coffee Co.",
+      "industry": "Consumer / DTC",
+      "size": "32 employees",
+      "stage": "Bootstrapped",
+      "hq": "Portland, OR",
+      "website": "https://example-perch-coffee.com",
+      "primary_contact": {
+        "name": "Eleanor Vance",
+        "title": "Head of Operations",
+        "email": "eleanor@example-perch.test"
+      },
+      "deals": [
+        {
+          "id": "11111111-1111-1111-1111-111111111301",
+          "title": "Subscription churn diagnostic + intervention",
+          "stage": "kickoff",
+          "amount_usd": 65000,
+          "trigger_event": "12-month subscriber retention dropped 14 points QoQ"
+        }
+      ],
+      "projects": [
+        {
+          "id": "22222222-2222-2222-2222-222222222301",
+          "title": "Inventory forecast model v1",
+          "status": "complete",
+          "phase": "wrap-up"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "name": "Kestrel Capital",
+      "industry": "Fintech / Asset management",
+      "size": "140 employees",
+      "stage": "Profitable, late-stage",
+      "hq": "New York, NY",
+      "website": "https://example-kestrel-capital.com",
+      "primary_contact": {
+        "name": "Wei Zhang",
+        "title": "Head of Platform",
+        "email": "wei.zhang@example-kestrel.test"
+      },
+      "deals": [
+        {
+          "id": "11111111-1111-1111-1111-111111111401",
+          "title": "Compliance evidence automation",
+          "stage": "sow_signed",
+          "amount_usd": 420000,
+          "trigger_event": "SEC exam coming; manual evidence collection is a 6-FTE effort"
+        }
+      ],
+      "projects": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "name": "Lumen Logistics",
+      "industry": "Supply chain / B2B SaaS",
+      "size": "320 employees",
+      "stage": "Series C",
+      "hq": "Chicago, IL",
+      "website": "https://example-lumen-logistics.com",
+      "primary_contact": {
+        "name": "Aiden Walker",
+        "title": "VP Product",
+        "email": "aiden.walker@example-lumen.test"
+      },
+      "deals": [
+        {
+          "id": "11111111-1111-1111-1111-111111111501",
+          "title": "Shipper portal redesign",
+          "stage": "discovery",
+          "amount_usd": 310000,
+          "trigger_event": "Top 10 customers all asked for the same missing feature on the QBR"
+        }
+      ],
+      "projects": [
+        {
+          "id": "22222222-2222-2222-2222-222222222501",
+          "title": "Carrier API consolidation",
+          "status": "in_flight",
+          "phase": "delivery"
+        }
+      ]
+    }
+  ]
+}

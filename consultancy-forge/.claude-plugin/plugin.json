@@ -1,0 +1,19 @@
+{
+  "name": "consultancy-forge",
+  "version": "0.1.0",
+  "description": "An agentic team of specialists that turns a consultancy's website into presales-ready tools: crawl & index, GTM analysis, design system + mocks, Aspire/JS monorepo build, QA. Phase commands with explicit human approval gates.",
+  "author": {
+    "name": "Colin McCaleb"
+  },
+  "homepage": "https://github.com/your-org/consultancy-forge",
+  "keywords": [
+    "agents",
+    "consultancy",
+    "presales",
+    "go-to-market",
+    "aspire",
+    "design-system",
+    "monorepo"
+  ],
+  "license": "MIT"
+}

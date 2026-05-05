@@ -1,0 +1,20 @@
+{
+  "name": "tech-accelerator-forge",
+  "version": "0.1.0",
+  "description": "Builds a suite of engineering accelerators (CLIs, libraries, code generators, internal web tools) that the consultancy's technology team uses on client engagements. Crawls the consultancy's delivery patterns, proposes accelerators tied to actual service lines, designs and builds them as a multi-package monorepo with approval gates.",
+  "author": {
+    "name": "Colin McCaleb"
+  },
+  "homepage": "https://github.com/your-org/tech-accelerator-forge",
+  "keywords": [
+    "agents",
+    "engineering-accelerators",
+    "delivery-toolkit",
+    "consultancy",
+    "cli",
+    "library",
+    "code-generator",
+    "monorepo"
+  ],
+  "license": "MIT"
+}

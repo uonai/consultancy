@@ -1,0 +1,19 @@
+{
+  "name": "tool-forge",
+  "version": "0.1.0",
+  "description": "Build one focused tool from minimal inputs. Give it a client website URL (for brand) and an optional reference site (for design inspiration), describe the tool in a sentence, and the agent team designs and ships a single Aspire/JS+TS app with approval gates between phases.",
+  "author": {
+    "name": "Colin McCaleb"
+  },
+  "homepage": "https://github.com/your-org/tool-forge",
+  "keywords": [
+    "agents",
+    "single-tool",
+    "rapid-build",
+    "aspire",
+    "design-system",
+    "brand-aware",
+    "design-inspiration"
+  ],
+  "license": "MIT"
+}
